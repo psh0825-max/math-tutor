@@ -1,0 +1,7 @@
+feat: math-tutor production readiness overhaul
+
+- Security: remove hardcoded API keys, add input validation, rate limiting
+- UX: add pricing page, ConfirmDialog, aria-labels, loading skeletons
+- SEO: per-page metadata, sitemap, robots.txt, PWA manifest
+- Legal: rewrite privacy policy and terms for Korean law
+- Fix: move problem-bank out of public, add 404 page

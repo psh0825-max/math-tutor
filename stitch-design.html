@@ -1,0 +1,701 @@
+﻿<!-- Design System -->
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>수학친구 - 홈</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#9decd2",
+              "on-primary-fixed": "#00452d",
+              "error": "#b31b25",
+              "inverse-surface": "#00110c",
+              "secondary-dim": "#005867",
+              "primary-fixed": "#69f6b8",
+              "secondary-fixed-dim": "#48d4f3",
+              "secondary-fixed": "#65e1ff",
+              "on-error-container": "#570008",
+              "tertiary-fixed": "#f8a010",
+              "surface-container-highest": "#9decd2",
+              "on-primary-container": "#005a3c",
+              "error-dim": "#9f0519",
+              "on-background": "#00362a",
+              "on-secondary": "#def7ff",
+              "tertiary-dim": "#714600",
+              "on-tertiary-container": "#4a2c00",
+              "primary-container": "#69f6b8",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#58e7ab",
+              "surface-container": "#b2f6de",
+              "error-container": "#fb5151",
+              "background": "#d8fff0",
+              "tertiary-fixed-dim": "#e79400",
+              "surface-container-low": "#bffee7",
+              "secondary-container": "#65e1ff",
+              "surface": "#d8fff0",
+              "primary-dim": "#005c3d",
+              "on-surface-variant": "#2f6555",
+              "inverse-on-surface": "#72a895",
+              "on-error": "#ffefee",
+              "tertiary": "#815100",
+              "on-tertiary-fixed": "#2a1700",
+              "on-secondary-container": "#004f5d",
+              "secondary": "#006576",
+              "on-primary": "#c8ffe0",
+              "outline-variant": "#81b8a5",
+              "tertiary-container": "#f8a010",
+              "on-secondary-fixed": "#003a45",
+              "primary": "#006947",
+              "on-tertiary": "#fff0e3",
+              "surface-dim": "#8fe5c9",
+              "on-primary-fixed-variant": "#006544",
+              "on-tertiary-fixed-variant": "#563400",
+              "outline": "#4c8170",
+              "surface-bright": "#d8fff0",
+              "surface-container-high": "#a7f1d8",
+              "on-secondary-fixed-variant": "#005969",
+              "surface-tint": "#006947",
+              "on-surface": "#00362a",
+              "inverse-primary": "#69f6b8"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-emerald-50/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-sm shadow-emerald-900/5 flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-fixed shadow-sm">
+<img alt="Student Profile Avatar" class="w-full h-full object-cover" data-alt="cute 3d stylized avatar of a young smiling student with brown hair and glasses in a friendly educational style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQin43GMd7-sgqEaYEhdQPfj6KhoRiDAC0OSQ8m3fIYaSJOl-RHCFR8OiRLhZzkWzsNidAq1M_3uxbpWmuvUWZQmkGb7Ed9BRLBh37_GNQtQqiiFvRXBjJEFQJlWycEOPpwpduScCyrGq8g_64Fypu3RjNfozCoAyswxDnLETywz2w0b5ZW222OplxiVum0oWHG1HKxo-wujaTR7bAxMKlmFHawhJDJnT9Au6IYhPigFthanEotyEL8nq7BF-te74BgH9MkrW8GfM"/>
+</div>
+<div class="flex flex-col">
+<span class="text-on-background font-bold text-sm leading-tight">서우</span>
+<span class="text-primary font-black tracking-tight font-['Plus_Jakarta_Sans'] text-lg">수학친구</span>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-white/50 px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-tertiary-fixed text-xl" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="text-on-surface font-extrabold text-sm">7일 연속!</span>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto space-y-8">
+<!-- Level & XP Section (Editorial Hero) -->
+<section class="relative group">
+<div class="absolute -top-4 -right-2 w-24 h-24 bg-secondary/10 rounded-full blur-3xl group-hover:bg-secondary/20 transition-all"></div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] relative overflow-hidden border border-white/40">
+<div class="flex justify-between items-end mb-4">
+<div>
+<p class="text-on-surface-variant text-xs font-bold uppercase tracking-wider mb-1">Current Progress</p>
+<h2 class="text-display-sm font-black text-on-surface flex items-baseline gap-2">
+<span class="text-4xl text-primary">Lv. 12</span>
+<span class="text-sm text-on-surface-variant font-medium">Mastering Shapes</span>
+</h2>
+</div>
+<div class="text-right">
+<span class="text-primary font-bold text-lg">65%</span>
+<p class="text-[10px] text-on-surface-variant font-bold">450 / 700 XP</p>
+</div>
+</div>
+<!-- Progress Orbit Pattern -->
+<div class="w-full h-4 bg-surface-container-low rounded-full overflow-hidden p-1 shadow-inner">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full shadow-[0_0_12px_rgba(0,105,71,0.3)]" style="width: 65%"></div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Activity & Weak Topics -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Weekly Activity (Asymmetric Bar Graph) -->
+<div class="bg-surface-container-low rounded-lg p-6 flex flex-col justify-between min-h-[180px]">
+<h3 class="text-on-surface font-bold text-sm mb-4">활동 분석</h3>
+<div class="flex items-end justify-between h-24 gap-2 px-1">
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-white/40 rounded-t-full h-[40%]"></div>
+<span class="text-[10px] font-bold text-on-surface-variant">M</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-white/40 rounded-t-full h-[60%]"></div>
+<span class="text-[10px] font-bold text-on-surface-variant">T</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-primary/60 rounded-t-full h-[90%] shadow-lg shadow-primary/20"></div>
+<span class="text-[10px] font-bold text-primary font-black">W</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-white/40 rounded-t-full h-[50%]"></div>
+<span class="text-[10px] font-bold text-on-surface-variant">T</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-white/40 rounded-t-full h-[75%]"></div>
+<span class="text-[10px] font-bold text-on-surface-variant">F</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-white/40 rounded-t-full h-[30%]"></div>
+<span class="text-[10px] font-bold text-on-surface-variant">S</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-white/40 rounded-t-full h-[45%]"></div>
+<span class="text-[10px] font-bold text-on-surface-variant">S</span>
+</div>
+</div>
+</div>
+<!-- Weak Topic Recommend (Bento Style) -->
+<div class="bg-secondary-container rounded-lg p-6 relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300">
+<div class="absolute -right-6 -bottom-6 opacity-20 group-hover:scale-125 transition-transform">
+<span class="material-symbols-outlined text-8xl" style="font-variation-settings: 'FILL' 1;">calculate</span>
+</div>
+<span class="bg-white/30 text-on-secondary-container text-[10px] font-black px-2 py-1 rounded-full uppercase mb-2 inline-block">Focus Needed</span>
+<h3 class="text-on-secondary-container text-xl font-extrabold mb-1">분수의 기초</h3>
+<p class="text-on-secondary-container/70 text-sm font-medium mb-4 leading-snug">이 개념을 마스터하면<br/>다음 레벨로 넘어가요!</p>
+<button class="bg-on-secondary-container text-white text-xs font-bold px-4 py-2 rounded-full flex items-center gap-2 shadow-lg">
+                    복습하기
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Daily Challenge (The Main Canvas) -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="text-on-surface text-lg font-black flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary">star</span>
+                    오늘의 도전 과제
+                </h3>
+<span class="text-on-surface-variant text-xs font-bold">3개 남음</span>
+</div>
+<div class="space-y-4">
+<!-- Task Card 1 -->
+<div class="bg-surface-container-lowest rounded-lg p-5 flex items-center justify-between border-b-4 border-primary/10 hover:border-primary transition-all group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-primary-container flex items-center justify-center group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">exposure_plus_1</span>
+</div>
+<div>
+<h4 class="text-on-surface font-bold">세 자릿수 덧셈</h4>
+<div class="flex gap-2 mt-1">
+<span class="bg-secondary/10 text-secondary text-[10px] font-bold px-2 py-0.5 rounded-full">Normal</span>
+<span class="text-on-surface-variant text-[10px] font-bold">+ 15 XP</span>
+</div>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-outline group-hover:bg-primary group-hover:text-white group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-xl">play_arrow</span>
+</button>
+</div>
+<!-- Task Card 2 -->
+<div class="bg-surface-container-lowest rounded-lg p-5 flex items-center justify-between border-b-4 border-primary/10 hover:border-primary transition-all group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+</div>
+<div>
+<h4 class="text-on-surface font-bold">구구단 7단</h4>
+<div class="flex gap-2 mt-1">
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-0.5 rounded-full">Easy</span>
+<span class="text-on-surface-variant text-[10px] font-bold">+ 10 XP</span>
+</div>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-outline group-hover:bg-primary group-hover:text-white group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-xl">play_arrow</span>
+</button>
+</div>
+<!-- Task Card 3 (Completed Example Style) -->
+<div class="bg-surface-container-low/50 rounded-lg p-5 flex items-center justify-between opacity-60">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-white/60 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<h4 class="text-on-surface font-bold line-through">도형의 넓이</h4>
+<div class="flex gap-2 mt-1">
+<span class="bg-error/10 text-error text-[10px] font-bold px-2 py-0.5 rounded-full">Hard</span>
+<span class="text-primary text-[10px] font-black uppercase">Completed</span>
+</div>
+</div>
+</div>
+<div class="w-10 h-10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pt-3 pb-8 bg-white/70 dark:bg-slate-900/70 backdrop-blur-2xl rounded-t-[3rem] z-50 shadow-[0_-8px_30px_rgb(0,0,0,0.04)]">
+<!-- 홈 Active -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-emerald-600 to-emerald-400 text-white rounded-2xl px-4 py-2 scale-105 active:scale-95 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[11px] font-bold font-['Plus_Jakarta_Sans']">홈</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-900/40 dark:text-slate-500 px-4 py-2 hover:text-emerald-500 transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">edit_square</span>
+<span class="text-[11px] font-bold font-['Plus_Jakarta_Sans']">연습</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-900/40 dark:text-slate-500 px-4 py-2 hover:text-emerald-500 transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+<span class="text-[11px] font-bold font-['Plus_Jakarta_Sans']">학습</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-900/40 dark:text-slate-500 px-4 py-2 hover:text-emerald-500 transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">quiz</span>
+<span class="text-[11px] font-bold font-['Plus_Jakarta_Sans']">시험</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-900/40 dark:text-slate-500 px-4 py-2 hover:text-emerald-500 transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[11px] font-bold font-['Plus_Jakarta_Sans']">프로필</span>
+</a>
+</nav>
+<!-- Floating Action Button (FAB) - Highly Contextual to Home -->
+<button class="fixed right-6 bottom-32 w-16 h-16 rounded-full bg-primary text-white shadow-xl shadow-primary/30 flex items-center justify-center z-40 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</body></html>
+
+<!-- Home Dashboard -->
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#9decd2",
+              "on-primary-fixed": "#00452d",
+              "error": "#b31b25",
+              "inverse-surface": "#00110c",
+              "secondary-dim": "#005867",
+              "primary-fixed": "#69f6b8",
+              "secondary-fixed-dim": "#48d4f3",
+              "secondary-fixed": "#65e1ff",
+              "on-error-container": "#570008",
+              "tertiary-fixed": "#f8a010",
+              "surface-container-highest": "#9decd2",
+              "on-primary-container": "#005a3c",
+              "error-dim": "#9f0519",
+              "on-background": "#00362a",
+              "on-secondary": "#def7ff",
+              "tertiary-dim": "#714600",
+              "on-tertiary-container": "#4a2c00",
+              "primary-container": "#69f6b8",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#58e7ab",
+              "surface-container": "#b2f6de",
+              "error-container": "#fb5151",
+              "background": "#d8fff0",
+              "tertiary-fixed-dim": "#e79400",
+              "surface-container-low": "#bffee7",
+              "secondary-container": "#65e1ff",
+              "surface": "#d8fff0",
+              "primary-dim": "#005c3d",
+              "on-surface-variant": "#2f6555",
+              "inverse-on-surface": "#72a895",
+              "on-error": "#ffefee",
+              "tertiary": "#815100",
+              "on-tertiary-fixed": "#2a1700",
+              "on-secondary-container": "#004f5d",
+              "secondary": "#006576",
+              "on-primary": "#c8ffe0",
+              "outline-variant": "#81b8a5",
+              "tertiary-container": "#f8a010",
+              "on-secondary-fixed": "#003a45",
+              "primary": "#006947",
+              "on-tertiary": "#fff0e3",
+              "surface-dim": "#8fe5c9",
+              "on-primary-fixed-variant": "#006544",
+              "on-tertiary-fixed-variant": "#563400",
+              "outline": "#4c8170",
+              "surface-bright": "#d8fff0",
+              "surface-container-high": "#a7f1d8",
+              "on-secondary-fixed-variant": "#005969",
+              "surface-tint": "#006947",
+              "on-surface": "#00362a",
+              "inverse-primary": "#69f6b8"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #d8fff0;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(20px);
+      }
+      .math-gradient {
+        background: linear-gradient(135deg, #006947 0%, #69f6b8 100%);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background min-h-screen flex flex-col items-center">
+<!-- TopAppBar (Transactional Mode: Close action prioritized) -->
+<header class="fixed top-0 w-full z-50 bg-emerald-50/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-sm shadow-emerald-900/5 flex items-center justify-between px-6 h-16">
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-surface-container-highest transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-primary">close</span>
+</button>
+<span class="font-headline font-black tracking-tight text-emerald-700 text-lg">수학친구</span>
+</div>
+<div class="flex items-center gap-4">
+<!-- Timer Component -->
+<div class="flex items-center gap-2 bg-surface-container-lowest px-4 py-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">timer</span>
+<span class="font-headline font-bold text-on-surface tabular-nums">0:45</span>
+</div>
+<!-- Streak/Fire Icon from JSON -->
+<div class="flex items-center gap-1 text-emerald-600">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-bold">12</span>
+</div>
+</div>
+</header>
+<main class="w-full max-w-2xl px-6 pt-24 pb-12 flex flex-col gap-8 flex-1">
+<!-- Progress Indicator & Level Info -->
+<div class="flex flex-col gap-3">
+<div class="flex justify-between items-end">
+<div class="flex flex-col">
+<span class="text-on-surface-variant font-bold text-sm tracking-wide">덧셈과 뺄셈 (2)</span>
+<h2 class="text-on-surface font-headline font-extrabold text-xl">Question 4 of 10</h2>
+</div>
+<div class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold">
+                    Lv. 3 Intermediate
+                </div>
+</div>
+<!-- Progress Orbit/Bar -->
+<div class="w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full transition-all duration-500" style="width: 40%;"></div>
+</div>
+</div>
+<!-- Problem Display Area -->
+<div class="relative group">
+<!-- Asymmetrical Decorative Emoji -->
+<div class="absolute -top-6 -left-4 text-4xl transform -rotate-12 z-10 select-none">🧮</div>
+<div class="glass-card rounded-xl p-12 flex flex-col items-center justify-center text-center shadow-[0_20px_50px_rgba(0,54,42,0.08)] relative overflow-hidden">
+<!-- Abstract math pattern background -->
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none select-none">
+<div class="grid grid-cols-6 gap-8 p-4">
+<span class="text-4xl font-bold">+</span><span class="text-4xl font-bold">=</span>
+<span class="text-4xl font-bold">÷</span><span class="text-4xl font-bold">×</span>
+<span class="text-4xl font-bold">%</span><span class="text-4xl font-bold">√</span>
+</div>
+</div>
+<div class="relative z-10">
+<p class="text-on-surface-variant font-bold label-md mb-4 uppercase tracking-widest">다음 식을 계산하세요</p>
+<h1 class="text-on-surface font-headline font-black text-6xl md:text-7xl tracking-tighter mb-2">
+                        234 + 567 = ?
+                    </h1>
+</div>
+</div>
+</div>
+<!-- Hint Button Floating -->
+<div class="flex justify-center">
+<button class="flex items-center gap-2 bg-tertiary-container text-on-tertiary-container px-6 py-3 rounded-xl font-bold shadow-lg shadow-tertiary/20 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+                힌트 보기
+            </button>
+</div>
+<!-- Multiple Choice Bento Grid -->
+<div class="grid grid-cols-2 gap-4 md:gap-6 mt-4">
+<!-- Answer 801 -->
+<button class="surface-container-lowest group relative p-8 rounded-lg text-center hover:bg-surface-container-highest transition-all duration-300 active:scale-[0.97] shadow-sm hover:shadow-md border border-transparent hover:border-primary/10">
+<span class="block text-primary-dim font-headline font-black text-4xl">801</span>
+<span class="absolute top-3 left-3 w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-xs font-bold text-on-surface-variant">A</span>
+</button>
+<!-- Answer 791 (Correct) -->
+<button class="surface-container-lowest group relative p-8 rounded-lg text-center hover:bg-surface-container-highest transition-all duration-300 active:scale-[0.97] shadow-sm hover:shadow-md border border-transparent hover:border-primary/10">
+<span class="block text-primary-dim font-headline font-black text-4xl">791</span>
+<span class="absolute top-3 left-3 w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-xs font-bold text-on-surface-variant">B</span>
+</button>
+<!-- Answer 802 -->
+<button class="surface-container-lowest group relative p-8 rounded-lg text-center hover:bg-surface-container-highest transition-all duration-300 active:scale-[0.97] shadow-sm hover:shadow-md border border-transparent hover:border-primary/10">
+<span class="block text-primary-dim font-headline font-black text-4xl">802</span>
+<span class="absolute top-3 left-3 w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-xs font-bold text-on-surface-variant">C</span>
+</button>
+<!-- Answer 792 -->
+<button class="surface-container-lowest group relative p-8 rounded-lg text-center hover:bg-surface-container-highest transition-all duration-300 active:scale-[0.97] shadow-sm hover:shadow-md border border-transparent hover:border-primary/10">
+<span class="block text-primary-dim font-headline font-black text-4xl">792</span>
+<span class="absolute top-3 left-3 w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-xs font-bold text-on-surface-variant">D</span>
+</button>
+</div>
+<!-- Visual Anchor/Illustration -->
+<div class="mt-8 flex justify-center">
+<div class="w-24 h-24 rounded-full bg-surface-container-low flex items-center justify-center relative">
+<img alt="Learning Mascot" class="w-16 h-16 drop-shadow-xl animate-bounce" data-alt="cute friendly 3d math mascot character holding a textbook in a playful educational pose soft studio lighting emerald theme" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHQcTfB1iuW37XcDKkL669uEbPhwcBbJUGAZKQyaoByLH9Chn6IpJBa8oQ9Lk8VmwIMSoXX_C2WUOMXFTlB3ph4FEqwC-3PmxRfF-f_A1MWTDEFjvmEk0o5gwE9X3c0K6MCCk7BJUU3siNmZTvUUrOB-go5z5vvluSC66DqJgRYGElLhUoGmqeqFrjWvxwvAXaj08kYr6nFskxzy1NTBGo_NXtda0GrH6JeFs4jHPx4K0L9O2RYu249xCxWYCoOHXsvIKOda65aVk"/>
+<div class="absolute -right-2 -bottom-1 bg-white p-2 rounded-full shadow-sm text-sm">👍</div>
+</div>
+</div>
+</main>
+<!-- Navigation suppressed for focused SOLVE mode as per instructions -->
+</body></html>
+
+<!-- Solve Math Problem -->
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#9decd2",
+              "on-primary-fixed": "#00452d",
+              "error": "#b31b25",
+              "inverse-surface": "#00110c",
+              "secondary-dim": "#005867",
+              "primary-fixed": "#69f6b8",
+              "secondary-fixed-dim": "#48d4f3",
+              "secondary-fixed": "#65e1ff",
+              "on-error-container": "#570008",
+              "tertiary-fixed": "#f8a010",
+              "surface-container-highest": "#9decd2",
+              "on-primary-container": "#005a3c",
+              "error-dim": "#9f0519",
+              "on-background": "#00362a",
+              "on-secondary": "#def7ff",
+              "tertiary-dim": "#714600",
+              "on-tertiary-container": "#4a2c00",
+              "primary-container": "#69f6b8",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#58e7ab",
+              "surface-container": "#b2f6de",
+              "error-container": "#fb5151",
+              "background": "#d8fff0",
+              "tertiary-fixed-dim": "#e79400",
+              "surface-container-low": "#bffee7",
+              "secondary-container": "#65e1ff",
+              "surface": "#d8fff0",
+              "primary-dim": "#005c3d",
+              "on-surface-variant": "#2f6555",
+              "inverse-on-surface": "#72a895",
+              "on-error": "#ffefee",
+              "tertiary": "#815100",
+              "on-tertiary-fixed": "#2a1700",
+              "on-secondary-container": "#004f5d",
+              "secondary": "#006576",
+              "on-primary": "#c8ffe0",
+              "outline-variant": "#81b8a5",
+              "tertiary-container": "#f8a010",
+              "on-secondary-fixed": "#003a45",
+              "primary": "#006947",
+              "on-tertiary": "#fff0e3",
+              "surface-dim": "#8fe5c9",
+              "on-primary-fixed-variant": "#006544",
+              "on-tertiary-fixed-variant": "#563400",
+              "outline": "#4c8170",
+              "surface-bright": "#d8fff0",
+              "surface-container-high": "#a7f1d8",
+              "on-secondary-fixed-variant": "#005969",
+              "surface-tint": "#006947",
+              "on-surface": "#00362a",
+              "inverse-primary": "#69f6b8"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #d8fff0; /* fallback for background token */
+        }
+        .glass-header {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-emerald-50/70 backdrop-blur-xl shadow-sm shadow-emerald-900/5 flex items-center justify-between px-6 h-16">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="Avatar" data-alt="vibrant 3d avatar of a friendly student with glasses and a green hoodie on a soft pastel background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1XRAaSgFepugz0zwW58ZH2MXs31az4W84kWJxOb9ath7pyBB81f_t2IWZ7DtF6op55YnmMeWe33Z2nM8RyvkdS_db-Fd12cKZB-IY5zdqTaUvU2WCO6FBH4gBS4qJIk47u8nwIKz81SHAghvb7S0kvpZJU4Q4IILYkx4UNeHWmwSQsXDpcFWwXXgnagsxtmLzG1n_AOQ5L6lk9FfBawi02IFNivWFvySUh9SRiR2HvH9E0gG-RSOxGJ4aOynNMThKNI-xbUd2UoU"/>
+</div>
+<span class="text-emerald-700 font-black tracking-tight text-lg">수학친구</span>
+</div>
+<div class="text-emerald-600">
+<span class="material-symbols-outlined" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-bold ml-1">12</span>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-24 px-6 max-w-2xl mx-auto space-y-10">
+<!-- Welcome Section -->
+<header>
+<h1 class="text-3xl font-extrabold tracking-tight text-on-surface mb-2">오늘의 연습</h1>
+<p class="text-on-surface-variant font-medium">나의 수학 실력을 한 단계 업그레이드 해볼까요? 🚀</p>
+</header>
+<!-- Grade Selector (Horizontal Chips) -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<h2 class="text-lg font-bold">학년 선택</h2>
+<span class="text-primary font-semibold text-sm">초등학교</span>
+</div>
+<div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide no-scrollbar">
+<!-- 1학년 to 6학년 -->
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-surface-container-highest text-on-surface-variant font-bold transition-all active:scale-95">1학년</button>
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-surface-container-highest text-on-surface-variant font-bold transition-all active:scale-95">2학년</button>
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-gradient-to-br from-primary to-primary-container text-white shadow-lg shadow-primary/20 font-bold transition-all active:scale-95 scale-105">3학년</button>
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-surface-container-highest text-on-surface-variant font-bold transition-all active:scale-95">4학년</button>
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-surface-container-highest text-on-surface-variant font-bold transition-all active:scale-95">5학년</button>
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-surface-container-highest text-on-surface-variant font-bold transition-all active:scale-95">6학년</button>
+</div>
+</section>
+<!-- Topic Grid (2-column layout) -->
+<section class="space-y-4">
+<h2 class="text-lg font-bold">학습 주제</h2>
+<div class="grid grid-cols-2 gap-4">
+<!-- Card 1: 덧셈 -->
+<div class="relative overflow-hidden group p-6 rounded-lg bg-surface-container-lowest border border-outline-variant/15 flex flex-col items-center justify-center text-center gap-3 transition-all hover:translate-y-[-4px] hover:shadow-xl hover:shadow-primary/5">
+<span class="text-4xl absolute -top-2 -left-2 opacity-20 group-hover:opacity-100 transition-opacity">➕</span>
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center text-3xl">➕</div>
+<span class="font-bold text-on-surface">덧셈</span>
+</div>
+<!-- Card 2: 뺄셈 -->
+<div class="relative overflow-hidden group p-6 rounded-lg bg-surface-container-lowest border border-outline-variant/15 flex flex-col items-center justify-center text-center gap-3 transition-all hover:translate-y-[-4px] hover:shadow-xl hover:shadow-primary/5">
+<span class="text-4xl absolute -top-2 -left-2 opacity-20 group-hover:opacity-100 transition-opacity">➖</span>
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center text-3xl">➖</div>
+<span class="font-bold text-on-surface">뺄셈</span>
+</div>
+<!-- Card 3: 곱셈 -->
+<div class="relative overflow-hidden group p-6 rounded-lg bg-surface-container-lowest border border-outline-variant/15 flex flex-col items-center justify-center text-center gap-3 transition-all hover:translate-y-[-4px] hover:shadow-xl hover:shadow-primary/5">
+<span class="text-4xl absolute -top-2 -left-2 opacity-20 group-hover:opacity-100 transition-opacity">✖️</span>
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center text-3xl">✖️</div>
+<span class="font-bold text-on-surface">곱셈</span>
+</div>
+<!-- Card 4: 나눗셈 -->
+<div class="relative overflow-hidden group p-6 rounded-lg bg-surface-container-lowest border border-outline-variant/15 flex flex-col items-center justify-center text-center gap-3 transition-all hover:translate-y-[-4px] hover:shadow-xl hover:shadow-primary/5">
+<span class="text-4xl absolute -top-2 -left-2 opacity-20 group-hover:opacity-100 transition-opacity">➗</span>
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center text-3xl">➗</div>
+<span class="font-bold text-on-surface">나눗셈</span>
+</div>
+<!-- Card 5: 분수 -->
+<div class="relative overflow-hidden group p-6 rounded-lg bg-surface-container-lowest border border-outline-variant/15 flex flex-col items-center justify-center text-center gap-3 transition-all hover:translate-y-[-4px] hover:shadow-xl hover:shadow-primary/5">
+<span class="text-4xl absolute -top-2 -left-2 opacity-20 group-hover:opacity-100 transition-opacity">🥧</span>
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center text-3xl">🥧</div>
+<span class="font-bold text-on-surface">분수</span>
+</div>
+<!-- Card 6: 도형 -->
+<div class="relative overflow-hidden group p-6 rounded-lg bg-surface-container-lowest border border-outline-variant/15 flex flex-col items-center justify-center text-center gap-3 transition-all hover:translate-y-[-4px] hover:shadow-xl hover:shadow-primary/5">
+<span class="text-4xl absolute -top-2 -left-2 opacity-20 group-hover:opacity-100 transition-opacity">📐</span>
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center text-3xl">📐</div>
+<span class="font-bold text-on-surface">도형</span>
+</div>
+</div>
+</section>
+<!-- Difficulty Selector -->
+<section class="space-y-4">
+<h2 class="text-lg font-bold">난이도 설정</h2>
+<div class="bg-surface-container-low p-2 rounded-xl flex gap-1">
+<button class="flex-1 py-3 px-4 rounded-lg text-sm font-bold text-on-surface-variant hover:bg-surface-container transition-all">Easy</button>
+<button class="flex-1 py-3 px-4 rounded-lg text-sm font-bold bg-surface-container-lowest shadow-sm text-primary transition-all">Normal</button>
+<button class="flex-1 py-3 px-4 rounded-lg text-sm font-bold text-on-surface-variant hover:bg-surface-container transition-all">Hard</button>
+</div>
+</section>
+<!-- Start Button -->
+<section class="pt-4">
+<button class="w-full py-5 rounded-xl bg-gradient-to-r from-primary to-secondary text-white text-lg font-extrabold shadow-xl shadow-primary/20 active:scale-95 transition-all">
+                연습 시작하기
+            </button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pt-3 pb-8 bg-white/70 backdrop-blur-2xl shadow-[0_-8px_30px_rgb(0,0,0,0.04)] rounded-t-[3rem] z-50">
+<!-- 홈 -->
+<a class="flex flex-col items-center justify-center text-emerald-900/40 px-4 py-2 hover:text-emerald-500 transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="text-[11px] font-bold">홈</span>
+</a>
+<!-- 연습 (Active) -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-emerald-600 to-emerald-400 text-white rounded-2xl px-4 py-2 scale-105 transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="edit_square" style="font-variation-settings: 'FILL' 1;">edit_square</span>
+<span class="text-[11px] font-bold">연습</span>
+</a>
+<!-- 학습 -->
+<a class="flex flex-col items-center justify-center text-emerald-900/40 px-4 py-2 hover:text-emerald-500 transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="menu_book">menu_book</span>
+<span class="text-[11px] font-bold">학습</span>
+</a>
+<!-- 시험 -->
+<a class="flex flex-col items-center justify-center text-emerald-900/40 px-4 py-2 hover:text-emerald-500 transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="quiz">quiz</span>
+<span class="text-[11px] font-bold">시험</span>
+</a>
+<!-- 프로필 -->
+<a class="flex flex-col items-center justify-center text-emerald-900/40 px-4 py-2 hover:text-emerald-500 transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="text-[11px] font-bold">프로필</span>
+</a>
+</nav>
+</body></html>
